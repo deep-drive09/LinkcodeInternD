@@ -1,0 +1,44 @@
+*{
+    margin: none;
+}
+
+nav{
+    height: 100px;
+    width: 95%;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 1px 5px 4px grey;
+    position: fixed;
+    left: 28px;
+    background-image: url(./demon.jpg);
+    background-color: rgba(rgb(0, 0, 0), green, blue, 0.3);
+    opacity: 0.8;
+    
+}
+
+h1{
+    margin-left: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+}
+
+ul{
+    width: 300px;
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+button{
+    padding: 10px;
+    color:black;
+    position: relative;
+    right: 20px;
+    border-radius: 25px;
+    
+}
