@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#parent {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 20px 40px; /* top padding clears the fixed navbar */
+}
+
+nav {
+    height: 75px;
+    width: calc(100% - 30px);
+    max-width: 1400px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff;
+    box-shadow: 0 10px 20px grey;
+    z-index: 1000;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+#parent1 {
+    text-align: center;
+    margin-top: 60px;
+}
+
+#tail {
+    margin-bottom: 10px;
+}
+
+#sad {
+    margin-bottom: 40px;
+}
+
+/* Flexbox wrapper for the 3 cards */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Shared styles for all cards */
+.block {
+    flex: 1 1 280px;       /* grows/shrinks nicely, wraps below 280px */
+    max-width: 350px;
+    min-height: 200px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+#child1 {
+    background-color: aqua;
+}
+
+#child2,
+#child3 {
+    background-color: rgb(255, 0, 217);
+}
+
+/* Tablet (601px to 900px) */
+@media (max-width: 900px) {
+    .block {
+        flex: 1 1 calc(50% - 25px);
+    }
+}
+
+/* Mobile (up to 600px) */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 15px;
+        gap: 10px;
+    }
+
+    ul {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    #parent {
+        padding-top: 120px; /* extra space for the taller stacked navbar */
+    }
+
+    .block {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
